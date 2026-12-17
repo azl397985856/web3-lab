@@ -1,6 +1,6 @@
 # web3-lab
 
-博客里 web3 文章的配套代码，加上 WTF Academy Solidity 101 的练习合约。两块互相独立，各在自己的目录里。
+博客里 web3 文章的配套代码。
 
 ## pos/
 
@@ -27,15 +27,3 @@ python3 pos/estimate_stake.py           # 要联网，默认抽 8 万个验证�
 `estimate_stake.py` 需要代理的话，先设好 `https_proxy` 环境变量。
 
 规则依据 [consensus-specs v1.6.0](https://github.com/ethereum/consensus-specs/tree/v1.6.0)，对应以太坊主网 2026 年 12 月的规则。协议升级后数字会变，变了 `test_pos.py` 会红。
-
-## solidity/
-
-照着 [WTF Academy Solidity 101](https://github.com/WTFAcademy/WTF-Solidity) 一讲一练。合约在 `src/`，测试在 `test/`，每讲的笔记和进度在 [solidity/NOTES.md](solidity/NOTES.md)。
-
-写合约、跑合约用 [Remix](https://remix.ethereum.org) 就够了。本地的 forge 只用来跑测试：
-
-```sh
-cd solidity
-forge build
-forge test
-```

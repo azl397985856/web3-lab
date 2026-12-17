@@ -13,15 +13,3 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 -m unittest discover -s pos -v
-
-  solidity:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-      - uses: foundry-rs/foundry-toolchain@v1
-      - run: forge build
-        working-directory: solidity
-      - run: forge test
-        working-directory: solidity
