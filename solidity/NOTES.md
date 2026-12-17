@@ -4,11 +4,11 @@
 
 ## 每一讲怎么走
 
-1. 在 [Remix](https://remix.ethereum.org) 里新建文件，照着课程写合约、部署、点按钮。课程本身就是按 Remix 讲的，一个浏览器够用。
-2. 写完的合约存到这个仓库的 `src/`，文件名跟着课程走：`WTF01_HelloWeb3.sol`、`WTF02_ValueTypes.sol`。
-3. 测试和笔记随后补上：`test/WTF01.t.sol`，加上本文里对应那一讲的三个小节。
+1. 在 Remix 里连上本地的 `src` 目录（连法见下），在 localhost 工作区里新建文件，照着课程写合约、部署、点按钮。课程本身就是按 Remix 讲的，一个浏览器够用。
+2. 在 Remix 里按保存，文件就直接进了这个仓库的 `src/`，不用另外复制。文件名跟着课程走：`WTF01_HelloWeb3.sol`、`WTF02_ValueTypes.sol`。
+3. 一讲写完说一声，测试和笔记随后补上：`test/WTF01.t.sol`，加上本文里对应那一讲的三个小节。
 
-想让 Remix 直接读写本地的 `src/` 目录，在仓库根目录跑 remixd（需要 Node.js）：
+连本地目录用的是 remixd（需要 Node.js），在仓库根目录跑：
 
 ```sh
 npx @remix-project/remixd -s solidity/src
